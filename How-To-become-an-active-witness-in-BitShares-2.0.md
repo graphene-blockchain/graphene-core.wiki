@@ -1,16 +1,16 @@
 This document serves as an introduction on how to become an actively block
-producing witness in in the BitShares2.0 network. Please note that there
+producing witness in in the Graphene 3.0 network. Please note that there
 currently is no public testnet available, hence, this howto will fail at the
 last few steps. However, we feel that we should inform interested parties about
 how to prepare their machines for participation as witness as soon as possible.
 
-We will have to import an existing account from the BitShares 0.9 network and
+We will have to import an existing account from the Graphene 0.9 network and
 add some initial funds for the witness registration fee. After that, we will
 create, configure and run a witness node.
 
-## Preparations in BitShares 0.9 network
+## Preparations in Graphene 0.9 network
 
-### Extracting an account from BitShares 0.9
+### Extracting an account from Graphene 0.9
 To create a new account, you will need to start with an existing account with
 some of the BTS asset that will pay the transaction fee registering your new
 witness. Get your `<wif>` key from BitShares 0.9 via
@@ -18,16 +18,16 @@ witness. Get your `<wif>` key from BitShares 0.9 via
     BitShares0.9: >>> wallet_dump_account_private_key <accountname> "owner_key"
     "5....."  # the <owner wif key>
 
-### Extracting balances from BitShares 0.9
+### Extracting balances from Graphene 0.9
 The key we have extracted previously only gives access to the registered name.
 Hence, none of the accounts in the genesis block have balances in them. In the
-first BitShares network, accounts were less tightly coupled to balances.
+first Graphene network, accounts were less tightly coupled to balances.
 Balances were associated with public keys, and an account could have hundreds of
 public keys with balances (or, conversely, public keys with balances could exist
 without any account associated with them). 
 
 In order to get a witness registered we need to import approximately $120 worth of
-BTS into the BitShares 2.0 client later.
+BTS into the Graphene 3.0 client later.
 
 #### Manually extracting private keys (most secure way)
 We can extract the required private keys that hold funds this way. First we get
@@ -61,7 +61,7 @@ Pick one or more address for BTS balances and dump the corresponding private key
     "5......." # the <balance wif key>
 
 Note: Make sure to secure these private keys, as they are unencrypted and give
-access to the funds in the BitShares 0.9 network. You may loose your money if
+access to the funds in the Graphene 0.9 network. You may loose your money if
 you are not an secure computer!
 
 #### Scripted extraction with Python (requires code audit)
@@ -73,7 +73,7 @@ A Python script located at
 [github](https://github.com/xeroc/bitshares-pytools/blob/master/tools/getbalancekeys.py)
 may help you to retrieve private keys for your balances.
 You need to modify the first few lines of the script in order to get a
-connection to your BitShares daemon.
+connection to your Graphene daemon.
 
     $ edit getbalancekeys.py
         [...]
@@ -106,7 +106,7 @@ balance:
 You will only need BTS balances and the one of your account owner keys in order
 to become a witness.
 
-## BitShares 2.0 network (or Graphene testnet)
+## Graphene 2.0 network (or Graphene testnet)
 
 We now have everything prepared to
 

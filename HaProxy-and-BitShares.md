@@ -1,4 +1,4 @@
-# Using BitShares-core behind HaProxy
+# Using Graphene-core behind HaProxy
 
 This page explains how to use HaProxy as loadbalancer for
 bitshares-core.

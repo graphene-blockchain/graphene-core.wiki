@@ -22,7 +22,7 @@ BitShares-Core Build Instructions for macOS
    As mentioned elsewhere, BitShares-Core depends on the third-party libraries "Boost" and "OpenSSL". These libraries need to be in certain version ranges. At the moment, Boost needs to be between 1.58 and 1.74. OpenSSL needs to be in the 1.0.x or 1.1.x range.
 
    * Boost:
-     It's likely that the default boost version in brew has issues or not yet supported by us. If you just want to build BitShares-Core, use an older version of boost from our own HomeBrew Tap:
+     It's likely that the default boost version in brew has issues or not yet supported by us. If you just want to build Graphene-Core, use an older version of boost from our own HomeBrew Tap:
      ```
      brew install bitshares/boost/boost@1.69
      ```
@@ -54,13 +54,13 @@ BitShares-Core Build Instructions for macOS
    brew install google-perftools
    ```
 
-7. Clone the BitShares-Core repository:
+7. Clone the Graphene-Core repository:
    ```
-   git clone https://github.com/bitshares/bitshares-core.git
+   git clone https://github.com/graphene-blockchain/graphene-core.git
    cd bitshares-core
    ```
 
-8. Build BitShares-Core:
+8. Build Graphene-Core:
    ```
    git submodule update --init --recursive
    cmake .

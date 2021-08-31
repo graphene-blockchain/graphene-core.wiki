@@ -63,7 +63,7 @@ After elasticsearch is installed increase heap size depending in your RAM:
 
 ## Installation
 
-You need to have bitshares-core and its dependencies installed(https://github.com/bitshares/bitshares-core#getting-started).
+You need to have bitshares-core and its dependencies installed(https://github.com/graphene-blockchain/graphene-core#getting-started).
 
 In ubuntu 18.04 all the dependencies for elasticsearch database are installed by default. Just get the last version(or desired version) at:
 
@@ -88,8 +88,8 @@ Please note ES does not run as root, make a normal user account by and proceed a
 Clone the bitshares repo and install bitshares:
 
 ```
-git clone https://github.com/bitshares/bitshares-core
-cd bitshares-core
+git clone https://github.com/graphene-blockchain/graphene-core
+cd graphene-core
 git checkout -t origin/develop
 git submodule update --init --recursive
 cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo .
@@ -168,7 +168,7 @@ The ES plugin have the following parameters passed by command line or config fil
 - `elasticsearch-index-prefix` - Prefix for the indexes (bitshares-)
 - `elasticsearch-operation-object` - Save operation as object. Very important feature to search inside operation fields, default: on
 - `elasticsearch-start-es-after-block` - Start doing ES job after block. An important maintenance option that will help if your node crash to restart the ES dumping only after the specifying block. By default this is 0 so all blocks will be saved but this is only to start from scratch.
-- `elasticsearch-operation-string` - Save operation as string. Needed to serve history api calls. This is turned off by defualt as default `elasticsearch-mode` is to only save. If enabled will allow bitshares-core api call `get_account_history` to use ES instead of internal storage limited database.
+- `elasticsearch-operation-string` - Save operation as string. Needed to serve history api calls. This is turned off by defualt as default `elasticsearch-mode` is to only save. If enabled will allow graphene-core api call `get_account_history` to use ES instead of internal storage limited database.
 - `elasticsearch-mode` - Mode of operation: only_save(0), only_query(1), all(2). Default: 0
 
 Options for the `es_objects` plugins are:

@@ -16,7 +16,7 @@ This creates a declare-wait-sample-resolve cycle consisting of the declaration w
 Equitable shorting
 ------------------
 
-Another modification which I have been thinking about for a very long time is *equitable shorting*, which does away with the traditional shorting mechanics.  Equitable shorting divides the short side into *short shares* which are fully tradeable and fungible.  Unlike BitShares-style shorting, all short positions have equal debt-to-collateral ratios in equitable shorting, and short positions are naturally divisible (to the satoshi), transferrable, tradeable, and fungible.  Equitable shorting offers substantial bookkeeping advantages, and the mechanics are much easier to explain than shorting.  Furthermore, depending on the details of the mechanics, it may be possible to design equitable shorting in a manner that separates (at least to some extent) *market* activities (involving counterparties making deals with each other) from *supply* activities (involving creation or redemption of long/short shares).
+Another modification which I have been thinking about for a very long time is *equitable shorting*, which does away with the traditional shorting mechanics.  Equitable shorting divides the short side into *short shares* which are fully tradeable and fungible.  Unlike Graphene-style shorting, all short positions have equal debt-to-collateral ratios in equitable shorting, and short positions are naturally divisible (to the satoshi), transferrable, tradeable, and fungible.  Equitable shorting offers substantial bookkeeping advantages, and the mechanics are much easier to explain than shorting.  Furthermore, depending on the details of the mechanics, it may be possible to design equitable shorting in a manner that separates (at least to some extent) *market* activities (involving counterparties making deals with each other) from *supply* activities (involving creation or redemption of long/short shares).
 
 Balanced supply operations
 --------------------------
@@ -81,7 +81,7 @@ The number of long shares issued will be determined by the price.  2500 BTS at $
 also created.
 
 To simplify discussion, let's say Alice transfers the long shares to Lisa.  (Long holders will have names starting with letters "L" and later, short holders will begin with "A".  A list
-of alphabetical names is available in BitShares at https://github.com/BitShares/bitshares/blob/3ebe73b463d637d3c0e991d6abd4613b68bed3b6/tests/drltc_tests/tscript/genesis.py#L31 ).
+of alphabetical names is available in Graphene at https://github.com/BitShares/bitshares/blob/3ebe73b463d637d3c0e991d6abd4613b68bed3b6/tests/drltc_tests/tscript/genesis.py#L31 ).
 We have these books:
 
     -------------------------------------------

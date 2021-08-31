@@ -1,4 +1,4 @@
-## [DRAFT] BitShares Contribution Guidance Using GitHub
+## [DRAFT] Graphene Contribution Guidance Using GitHub
 
 This document, as a draft, intends to provide guidance and solicit feedback from Team Members and the Community. It does not intend to be a directive at this time. The goal is to explore, refine and finally define a collaboration framework using GitHub. Provided below are links to sample items for demonstration purposes. After reading the article, you are encouraged to apply the concepts introduced within the [Contribution Guide Project](https://github.com/bitshares/bitshares-core/projects/6) for further refinement. Please provide feedback by opening an Issue or commenting therein. Once the Core Team has refined their processes, this document will loose its [DRAFT] status and we apply the concepts throughout the BitShares-Core repo.
 
@@ -16,7 +16,7 @@ For the benefit of a reader unfamiliar with the GitHub platform, the concepts be
 
 Agile software development is is an umbrella term for a set of methods and practices based on the values and principles expressed in the [Agile Manifesto](http://agilemanifesto.org/). Solutions evolve through collaboration between self-organizing, cross-functional teams utilizing the appropriate practices for their context.
 
-Please note: The BitShares Core Team intends to adopt agile principals where appropriate, but not be strictly held to them. 
+Please note: The Graphene Core Team intends to adopt agile principals where appropriate, but not be strictly held to them. 
 
 - GitHub Repository
 

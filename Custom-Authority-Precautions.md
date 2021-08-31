@@ -13,7 +13,7 @@ There are, however, certain challenges or weaknesses with restricting the custom
 
 ## Restricting Extensions in Operations
 
-Some operations have an `extension` type member which is intended to carry supplemental information.  When an authorizing party wishes to restrict the extension member from being used by an authorized party, it is not technically possible as of [BitShares 4.0](https://github.com/bitshares/bitshares-core/milestone/17?closed=1), to enforce the `extension` type member be set to `void_t` as is possible with other `optional<>` members.  Instead _each member of the `extension` type_ must be have restrictions placed on them such that the extension member is effectively prohibited from being set.
+Some operations have an `extension` type member which is intended to carry supplemental information.  When an authorizing party wishes to restrict the extension member from being used by an authorized party, it is not technically possible as of [BitShares 4.0](https://github.com/graphene-blockchain/graphene-core/milestone/17?closed=1), to enforce the `extension` type member be set to `void_t` as is possible with other `optional<>` members.  Instead _each member of the `extension` type_ must be have restrictions placed on them such that the extension member is effectively prohibited from being set.
  
 ## Restricting Optional Members in Operations
 
@@ -25,15 +25,15 @@ Every mandatory member in an operation which should be restricted, in the opinio
 
 ## New Members in Old Operations
 
-If future releases add a new member to an old operation, existing custom authorities for that operation will be unaware of them and will not be able to restrict authorized parties from specifying that value.  _Therefore such an addition should be cautiously implemented by future BitShares developers_.
+If future releases add a new member to an old operation, existing custom authorities for that operation will be unaware of them and will not be able to restrict authorized parties from specifying that value.  _Therefore such an addition should be cautiously implemented by future Graphene developers_.
 
 ## New Operations
 
-New operations will be better suited for use with custom operations if they have a narrow focus.  For example, any account that wishes to update its voting slate may only do so, as of [BitShares 4.0](https://github.com/bitshares/bitshares-core/milestone/17?closed=1), by using an [authorized voting key](https://github.com/bitshares/bitshares-core/wiki/Custom-Authority-Templates#template-authorized-voting-by-a-key) which makes use of the `account_update_operation`.  That custom authority must be tightly restricted because that operation is both broad and flexible.  In contrast, the proposed `account_update_votes_operation` from [BSIP-47](https://github.com/bitshares/bsips/blob/master/bsip-0047.md) is a narrowly defined and narrowly interpreted operation which is ideally suited for custom authorities.
+New operations will be better suited for use with custom operations if they have a narrow focus.  For example, any account that wishes to update its voting slate may only do so, as of [BitShares 4.0](https://github.com/graphene-blockchain/graphene-core/milestone/17?closed=1), by using an [authorized voting key](https://github.com/graphene-blockchain/graphene-core/wiki/Custom-Authority-Templates#template-authorized-voting-by-a-key) which makes use of the `account_update_operation`.  That custom authority must be tightly restricted because that operation is both broad and flexible.  In contrast, the proposed `account_update_votes_operation` from [BSIP-47](https://github.com/bitshares/bsips/blob/master/bsip-0047.md) is a narrowly defined and narrowly interpreted operation which is ideally suited for custom authorities.
 
 
 # Sample Restrictions
 
-Further examples of restrictions on custom authorities may be found in [Custom Authority Templates](https://github.com/bitshares/bitshares-core/wiki/Custom-Authority-Templates) and in the [custom authority unit tests](https://github.com/bitshares/bitshares-core/blob/release/tests/tests/custom_authority_tests.cpp).
+Further examples of restrictions on custom authorities may be found in [Custom Authority Templates](https://github.com/graphene-blockchain/graphene-core/wiki/Custom-Authority-Templates) and in the [custom authority unit tests](https://github.com/graphene-blockchain/graphene-core/blob/release/tests/tests/custom_authority_tests.cpp).
 
-When designing a new custom authority for a particular use case it is recommended to create an additional unit test for it.  This will test the new custom authority, and one can optionally generate the JSON template for it, with the use of `wdump((<NEW_CUSTOM_AUTHORIZATION_OPERATION>));`, which may subsequently be signed and broadcast with the CLI Wallet as is demonstrated in the [Custom Authority Templates](https://github.com/bitshares/bitshares-core/wiki/Custom-Authority-Templates).
+When designing a new custom authority for a particular use case it is recommended to create an additional unit test for it.  This will test the new custom authority, and one can optionally generate the JSON template for it, with the use of `wdump((<NEW_CUSTOM_AUTHORIZATION_OPERATION>));`, which may subsequently be signed and broadcast with the CLI Wallet as is demonstrated in the [Custom Authority Templates](https://github.com/graphene-blockchain/graphene-core/wiki/Custom-Authority-Templates).

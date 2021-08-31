@@ -1,4 +1,4 @@
-Threading in BitShares Core
+Threading in Graphene Core
 ===========================
 
 *Work in progress*

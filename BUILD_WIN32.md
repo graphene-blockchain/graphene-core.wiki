@@ -1,8 +1,8 @@
 Windows development environment setup and build instructions
 ============================
-This document will help you build Bitshares Core from its source code, assuming only that you have a fresh installation of Windows.
+This document will help you build Graphene Core from its source code, assuming only that you have a fresh installation of Windows.
 
-Note that compiling BitShares Core is not required to use the software. Pre-built binaries are available [here](https://github.com/bitshares/bitshares-core/releases).
+Note that compiling Graphene Core is not required to use the software. Pre-built binaries are available [here](https://github.com/graphene-blockchain/graphene-core/releases).
 
 #### Prerequisites ####
 * 64 bit windows operating system. Windows 10 was used for this document.
@@ -83,10 +83,10 @@ cd curl-build
 cmake -G "Visual Studio 16 2019" -A x64 -DCMAKE_USE_OPENSSL=ON -DCURL_DISABLE_FTP=ON -DCURL_DISABLE_LDAP=ON -DCURL_DISABLE_TELNET=ON -DCURL_DISABLE_DICT=ON -DCURL_DISABLE_FILE=ON -DCURL_DISABLE_TFTP=ON -DCURL_DISABLE_LDAPS=ON -DCURL_DISABLE_RTSP=ON -DCURL_DISABLE_POP3=ON -DCURL_DISABLE_IMAP=ON -DCURL_DISABLE_SMTP=ON -DCURL_DISABLE_GOPHER=ON -DCURL_STATICLIB=ON ..\
 cmake --build . --target install --config Release
 ```
-### Bitshares Core ###
+### Graphene Core ###
 Return once again to your C:\Development\cpp directory and type:
 ```
-git clone https://github.com/bitshares/bitshares-core
+git clone https://github.com/graphene-blockchain/graphene-core
 cd bitshares-core
 git submodule update --init --recursive
 cmake -G "Visual Studio 16 2019" -A x64 -DBOOST_ROOT=c:\Development\cpp\boost169 -DCURL_STATICLIB=ON -DCURL_LIBRARY="C:\Program Files\CURL\lib\libcurl_imp.lib" -DCURL_INCLUDE_DIR="C:\Program Files\CURL\include" -DOPENSSL_CONF_SOURCE="C:\Program Files\Common Files\SSL\openssl.cnf"

@@ -1,4 +1,4 @@
-New and updated developer information can be found at [Bitshares Developer Portal](https://dev.bitshares.works/) .
+New and updated developer information can be found at [Graphene Developer Portal](https://developers.gph.ai/) .
 
 * [[quick tips for devs]]
 
@@ -60,7 +60,7 @@ cmake -DBOOST_ROOT=~/boost160 .
 
 ### Integration (exchanges and other businesses)
 * [[Monitoring Accounts]]
-* [[BitShares Integration Guide (Single Node Edition)|https://dev.bitshares.works/en/master/bts_guide/tutorials/exchange_single_node.html]]
+* [[BitShares Integration Guide (Single Node Edition)|https://developers.gph.ai/en/latest/gph_guide/tutorials/exchange_single_node.html]]
 
 ### Witnesses
 * [[How to become an active witness in BitShares 2.0]]

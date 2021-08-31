@@ -1,8 +1,8 @@
-## DRAFT -- BitShares Coding Style / Guide
+## DRAFT -- Graphene Coding Style / Guide
 
 #### Standardization 
 
-This Cording Style Guide are specific to BitShares-Core codebase. It will save time to the programmer and reviewer.
+This Cording Style Guide are specific to Graphene-Core codebase. It will save time to the programmer and reviewer.
 
 #### Discussion
 

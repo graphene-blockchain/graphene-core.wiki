@@ -10,7 +10,7 @@ named `my-genesis.json`. This file dictates the initial state of the network.
 
 You can use the existing developer `genesis.json` file as an example.
 That file can be found at 
-https://github.com/bitshares/bitshares-core/blob/master/libraries/egenesis/genesis-dev.json
+https://github.com/graphene-blockchain/graphene-core/blob/master/libraries/egenesis/genesis-dev.json
 
 The rest of these instructions assume you create your `my-genesis.json` 
 file in a subdirectory named `genesis`.
